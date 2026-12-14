@@ -66,6 +66,7 @@ return <>
                 <option value="lightpink">Pink</option>
                 <option value="lightyellow">Yellow</option>
                 <option value="lavender">Purple</option>
+                <option value="lavender">Purple</option>
             </select>
             <button onClick={createnote} className="border-2 ml-6 w-40 h-9 rounded-2xl">{edited_id!==null ? "Save Changes":"Create"}</button>
         </div>
